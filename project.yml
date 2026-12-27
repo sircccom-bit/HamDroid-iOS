@@ -1,0 +1,19 @@
+name: HamDroid
+options:
+  bundleIdPrefix: org.hamdroid
+targets:
+  HamDroid:
+    type: application
+    platform: iOS
+    deploymentTarget: "15.0"
+    sources: [Sources]
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: HamDroid
+        UILaunchScreen: {}
+        NSLocationWhenInUseUsageDescription: Para mostrar el clima local.
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.hamdroid.app
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
